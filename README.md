@@ -6,6 +6,15 @@
 [![Japanese Documents](https://img.shields.io/badge/日本語-blue)](README_JP.md)
 [![中文文件](https://img.shields.io/badge/中文-red)](README_CN.md)
 
+> [!IMPORTANT]
+> **Starting a new project? Use [MistLib](https://github.com/tik-choco-lab/mistlib).**
+> MistNet is the earlier Unity-only library. MistLib is the newer P2P library from tik-choco-lab and runs in Unity, browsers and native apps.
+> It is a separate project with its own API, so MistNet code does not carry over as is.
+>
+> - [MistLib site](https://tik-choco-lab.github.io/mistlib/): overview
+> - [5-minute tutorial](https://github.com/tik-choco-lab/mistlib-examples#exchange-messages-in-two-tabs-on-one-computer): connect two browser tabs and exchange messages with only Python 3 and a browser
+> - [mistlib-unity](https://github.com/tik-choco-lab/mistlib-unity#readme): the Unity package
+
 # Features
 A fully decentralized network library for Unity based on WebRTC.
 It uses a signaling server only for the initial connection establishment, and thereafter realizes multiplayer communication basically without a server. A TURN server can also be used if necessary.
