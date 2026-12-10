@@ -4,6 +4,15 @@
 [![Releases](https://img.shields.io/github/release/tik-choco-lab/mistnet.svg)](https://github.com/tik-choco-lab/mistnet/releases)
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/tik-choco-lab/mistnet)
 
+> [!IMPORTANT]
+> **新しく始めるなら [MistLib](https://github.com/tik-choco-lab/mistlib) を使ってください。**
+> MistNet は以前の Unity 専用ライブラリです。MistLib は tik-choco-lab の新しい P2P ライブラリで、Unity、ブラウザー、ネイティブアプリで動きます。
+> 独自の API を持つ別プロジェクトのため、MistNet のコードはそのままでは使えません。
+>
+> - [MistLib のサイト](https://tik-choco-lab.github.io/mistlib/): 概要
+> - [5分チュートリアル](https://github.com/tik-choco-lab/mistlib-examples/blob/main/README.ja.md#同じ-pc-の-2-つのタブでメッセージをやり取りする): Python 3 とブラウザーだけで、2つのタブをつないでメッセージを送り合う
+> - [mistlib-unity](https://github.com/tik-choco-lab/mistlib-unity#readme): Unity パッケージ
+
 
 ## 特徴
 Unity向けのWebRTCベースのネットワークライブラリです。
